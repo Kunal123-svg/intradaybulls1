@@ -1,0 +1,1 @@
+# intradaybulls1
